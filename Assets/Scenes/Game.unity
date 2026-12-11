@@ -1968,6 +1968,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   moveSpeed: 5
   moveAction: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  minBounds: {x: -8, y: -4}
+  maxBounds: {x: 8, y: 4}
 --- !u!50 &1084766911
 Rigidbody2D:
   serializedVersion: 5
