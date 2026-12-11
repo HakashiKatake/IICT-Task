@@ -31,3 +31,9 @@ The deck shows the prototype and finished game side by side, explains the input 
 - The presentation uses a Canva template. [Dark Blue Yellow Indie Style](https://www.canva.com/templates/EAF2uK5NfN0-tv-and-film-pitch-deck-presentation-in-dark-blue-yellow-indie-style/)
 
 Codex assisted with bug fixes, the main menu, the presentation.
+
+## Demo Video 
+
+https://github.com/user-attachments/assets/99d5fbf6-5cd1-4d16-9bab-a291dabd35fa
+
+
