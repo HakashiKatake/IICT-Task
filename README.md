@@ -27,7 +27,7 @@ The deck shows the prototype and finished game side by side, explains the input 
 - Pixel Adventure UI tiles by Kenney, licensed under CC0. [Asset pack](https://kenney.nl/assets/ui-pack-pixel-adventure)
 - Menu music is “Another August” by The Cynic Project, licensed under CC0. [OpenGameArt](https://opengameart.org/content/another-august) · [Pixelsphere](https://pixelsphere.org/) · [Cynic Music](https://cynicmusic.com/)
 - Bungee font by David Jonathan Ross, licensed under the SIL Open Font License. [Bungee](https://djr.com/bungee)
-- The project also includes supplied character, star, and tree art, gameplay music, and sound effects. Source credits for these assets are pending confirmation.
+- The project also includes supplied character, star, and tree art, gameplay music, and sound effects. taken from Itchio: https://o-lobster.itch.io/
 - The presentation uses a Canva template. [Dark Blue Yellow Indie Style](https://www.canva.com/templates/EAF2uK5NfN0-tv-and-film-pitch-deck-presentation-in-dark-blue-yellow-indie-style/)
 
-Codex assisted with bug fixes, the main menu, the presentation, and this README.
+Codex assisted with bug fixes, the main menu, the presentation.
