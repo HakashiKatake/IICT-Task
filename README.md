@@ -2,7 +2,7 @@
 
 Star Dash is a 2D Unity arcade game by Saurabh Yadav. Collect **15 stars in 30 seconds** to win. Each pickup adds one point and spawns a new star somewhere in the arena.
 
-[**Play Star Dash in your browser**](https://play.unity.com/en/games/c4e78e3f-6abc-4334-bed1-1d54c1017f00/start-dash)
+[**Play Star Dash in your browser**](https://play.unity.com/en/games/c4e78e3f-6abc-4334-bed1-1d54c1017f00/star-dash)
 
 ## How to play
 
