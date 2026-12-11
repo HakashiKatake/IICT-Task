@@ -36,6 +36,7 @@ public class GameManager : MonoBehaviour
     {
         gameEnded = true;
         winPanel.SetActive(true);
+        AudioManager.Instance.PlayWinSFX();
         Time.timeScale = 0f;
     }
 
@@ -43,6 +44,7 @@ public class GameManager : MonoBehaviour
     {
         gameEnded = true;
         losePanel.SetActive(true);
+        AudioManager.Instance.PlayLoseSFX();
         Time.timeScale = 0f;
     }
 
